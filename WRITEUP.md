@@ -2,7 +2,7 @@
 
 **Created:** 2026-11-13  
 **Status:** ACTIVE  
-**Reference Template:** [KAGGLE_SOLUTION_WRITEUP_MASTER_TEMPLATE.md](file:///Users/vijai.k.mathew/Documents/npm-test2/kaggle/KAGGLE_SOLUTION_WRITEUP_MASTER_TEMPLATE.md)  
+**Reference Template:**  (KAGGLE_SOLUTION_WRITEUP_MASTER_TEMPLATE.md)  
 **Target Platform:** [Kaggle Orbit Wars Discussion Forum](https://www.kaggle.com/competitions/orbit-wars/discussion)
 
 ---
